@@ -1,3 +1,5 @@
+Olá, eu sou a Mariana 👋
+
 Desenvolvedora back-end no Rio de Janeiro. Trabalho com PHP e MySQL: crio APIs REST,
 integro sistemas externos e automatizo processos com Python.
 
